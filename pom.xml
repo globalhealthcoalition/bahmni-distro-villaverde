@@ -39,7 +39,7 @@
     <initializerVersion>1.2.0-SNAPSHOT</initializerVersion>
 
     <!-- Bahmni modules -->
-    <bahmnicoreVersion>0.92-SNAPSHOT</bahmnicoreVersion>
+    <bahmnicoreVersion>0.93.1</bahmnicoreVersion>
     <bahmniieomodVersion>0.91-SNAPSHOT</bahmniieomodVersion>
     <rulesengineVersion>0.91-SNAPSHOT</rulesengineVersion>
     <idgenwebservicesVersion>1.2-SNAPSHOT</idgenwebservicesVersion>
